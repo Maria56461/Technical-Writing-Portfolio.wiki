@@ -6,7 +6,7 @@ _Read Time: 8-10 minutes_
 1. [Key Features and General Information](#Key-Features-and-General-Information)<br>
    1.1 [Main Features and Use Cases](#Main-Features-and-Use-Cases)<br>
    1.2 [Tinkercad overview](#Tinkercad-overview)
-2. [Architecture Details](#Architecture-Details)
+2. [Architectural Details](#Architectural-Details)
 
 ### Key Features and General Information
 #### Main Features and Use Cases
@@ -21,4 +21,4 @@ Below you can see the circuit design made in [Tinkercad](https://www.tinkercad.c
 
 The following picture shows the block diagram of the project. To the Arduino board we directly connected a Breadboard, an LCD and a battery powered Real Time Clock (RTC) module. This module, once set on the first use, can keep the correct time on subsequent uses, even if the Arduino board is disconnected from the PC. Both the RTC module and the LCD use the I2C protocol, which makes connection to the board much easier and brings the advantage of pin saving. To the Breadboard we connected 4 buttons, a piezo buzzer and a 4-digit 7-segment display that shows the countdown when the timer function is activated. This display has 12 pins (one of the pins is unused, pins A-G are for each of the 7 segments of a digit, and pins D1-D4 are for indicating the status of each of the 4 digits- if that digit displays something, the corresponding pin will be on LOW, otherwise it will be on HIGH).
 
-### Architecture Details
+### Architectural Details
