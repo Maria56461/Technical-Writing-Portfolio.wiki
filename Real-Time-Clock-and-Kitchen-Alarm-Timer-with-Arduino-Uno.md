@@ -14,6 +14,6 @@ Once the time has elapsed, the _**buzzer**_ will play an alarm melody and an ani
 #### Tinkercad overview
 Below you can see the circuit design made in [Tinkercad](https://www.tinkercad.com/).
 
-[Circuit design](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Kitchen%20Timer%20and%20Real%20Time%20Clock.png)
+![Circuit design](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Kitchen%20Timer%20and%20Real%20Time%20Clock.png)
 
 
