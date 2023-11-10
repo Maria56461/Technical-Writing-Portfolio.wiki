@@ -83,7 +83,7 @@ This is how your project should look like after both the hardware and software d
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-1.jpeg" width="400" height="266">
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-2.jpeg" width="400" height="266"><br>
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-3.jpeg" width="300" height="400">
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-4.jpeg" width="300" height="400"><br>
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-4.jpeg" width="300" height="400"><br><br>
 After the hardware and software implementation, I got an **extremely accurate clock** that can be used in the kitchen mainly due to its **timer** functionality - my clock can count any number of seconds up to almost 3 hours and can trigger an alarm at the end of the time, which warns the cook that the baking time is over and the oven must be turned off. I tried to give the timer an interface as friendly as possible with the **animated drawings** on the **LCD**.
 <br><br>The clock and timer functions are **not** available simultaneously, but instead the timer can be reset to measure any number of seconds of your choice, and the clock will always keep the time accurate no matter if I disconnect the Arduino board from the computer for a while.
 > When the RTC module is used for the first time, it must be set to the correct hour, minute, second, day, month and year. It must be set using the instructions:<br>
