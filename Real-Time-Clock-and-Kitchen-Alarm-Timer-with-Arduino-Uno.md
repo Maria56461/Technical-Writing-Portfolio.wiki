@@ -73,9 +73,11 @@ This is how your project should look like after the hardware design is done.<br>
 #### Steps
 #### Result
 This is how your project should look like after both the hardware and software design are done.<br><br> 
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-result-1.jpeg" width="400" height="266">
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-result-2.jpeg" width="400" height="266">
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-result-3.jpeg" width="300" height="400">
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-1.jpeg" width="400" height="266">
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-2.jpeg" width="400" height="266"><br>
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-3.jpeg" width="300" height="400">
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-4.jpeg" width="300" height="400">
+
 #### Example
 [Here](https://github.com/Maria56461/Arduino-Real-Time-Clock-and-Kitchen-Alarm-Timer/blob/main/Real_Time_Clock_and_Kitchen_Alarm_Timer.ino) is an example of software implementation, but I strongly recommend trying to do it by yourself first. 
 ### Additional Scheme and Online Materials
