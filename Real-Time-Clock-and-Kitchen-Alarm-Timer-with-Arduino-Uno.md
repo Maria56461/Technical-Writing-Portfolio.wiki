@@ -11,8 +11,9 @@ _Read Time: 8-10 minutes_
 2. [Make the Hardware Design](#Make-the-Hardware-Design)<br>
    2.1 [Core Components](#Core-Components)<br>
    2.2 [Steps](#Steps)<br>
-   2.3 [Electronic Design](#Electronic-Design)
-2. [Make the Hardware Design](#Architectural-Details)
+   2.3 [Electronic Design](#Electronic-Design)<br>
+   2.4 [Result](#Result)
+2. [Make the Software Design](#Make-the-Software-Design)
 
 ### General Information and Key Features
 #### Introductory Information
@@ -57,4 +58,6 @@ Essential components for **hardware design**:
 #### Electronic Design
 For a better understanding of the project architecture, take a look at the electronic design as it can be made with [Eagle](https://www.autodesk.com/products/eagle/overview?term=1-YEAR&tab=subscription).
 ![Electronic Design](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Electronic%20Design.png)
+#### Result
+### Make the Software Design
 
