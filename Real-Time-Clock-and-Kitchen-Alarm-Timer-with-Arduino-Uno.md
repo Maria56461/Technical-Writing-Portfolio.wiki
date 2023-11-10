@@ -12,7 +12,11 @@ _Read Time: 8-10 minutes_
    2.1 [Core Components](#Core-Components)<br>
    2.2 [Steps](#Steps)<br>
    2.3 [Result](#Result)
-3. [Make the Software Design](#Make-the-Software-Design)
+3. [Make the Software Design](#Make-the-Software-Design)<br>
+   3.1 [Prerequisites](#Prerequisites)<br>
+   3.2 [Steps](#Steps)<br>
+   3.3 [Result](#Result)<br>
+   3.4 [Example](#Example)
 4. [Additional Scheme and Online Materials](#Additional-Scheme-and-Online-Materials)<br>
    4.1 [Electronic Design](#Electronic-Design)<br>
    4.2 [Recommended Online Materials](#Recommended-Online-Materials)
@@ -65,6 +69,11 @@ This is how your project should look like after the hardware design is done.<br>
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-3.jpeg" width="300" height="400">
 
 ### Make the Software Design
+#### Prerequisites
+#### Steps
+#### Result
+#### Example
+Here is an example of software implementation, but I strongly recommend trying to do it by yourself first. 
 ### Additional Scheme and Online Materials
 #### Electronic Design
 For a better understanding of the project architecture, take a look at the electronic design as it can be made with [Eagle](https://www.autodesk.com/products/eagle/overview?term=1-YEAR&tab=subscription).
