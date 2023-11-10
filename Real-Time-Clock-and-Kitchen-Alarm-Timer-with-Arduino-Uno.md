@@ -11,9 +11,11 @@ _Read Time: 8-10 minutes_
 2. [Make the Hardware Design](#Make-the-Hardware-Design)<br>
    2.1 [Core Components](#Core-Components)<br>
    2.2 [Steps](#Steps)<br>
-   2.3 [Electronic Design](#Electronic-Design)<br>
-   2.4 [Result](#Result)
-2. [Make the Software Design](#Make-the-Software-Design)
+   2.3 [Result](#Result)
+3. [Make the Software Design](#Make-the-Software-Design)
+4. [Additional Scheme and Online Materials](#Additional-Scheme-and-Online-Materials)<br>
+   4.1 [Electronic Design](#Electronic-Design)<br>
+   4.2 [Recommended Online Materials](#Recommended-Online-Materials)
 
 ### General Information and Key Features
 #### Introductory Information
@@ -55,9 +57,26 @@ Essential components for **hardware design**:
      * a **piezo buzzer**
      * a **4-digit 7-segment display** that shows the countdown when the timer function is activated
 > This display has 12 pins - one of the pins is unused, pins A-G are for each of the 7 segments of a digit, and pins D1-D4 are for indicating the status of each of the 4 digits (if that digit displays something, the corresponding pin will be set on _LOW_, otherwise it will be set on _HIGH_).
+
+#### Result
+This is how your project should look like after the hardware design is done.<br><br> 
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-1.jpeg" width="600" height="400">
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-2.jpeg" width="600" height="400">
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-3.jpeg" width="450" height="600">
+
+### Make the Software Design
+### Additional Scheme and Online Materials
 #### Electronic Design
 For a better understanding of the project architecture, take a look at the electronic design as it can be made with [Eagle](https://www.autodesk.com/products/eagle/overview?term=1-YEAR&tab=subscription).
 ![Electronic Design](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Electronic%20Design.png)
-#### Result
-### Make the Software Design
-
+#### Recommended Online Resources
+For additional information, please check the following online materials:
+* [How to work with RTC (Real Time Clock) module](https://www.youtube.com/watch?v=E6wkvTG2Ofs&t=91s)
+* [Use the LCD with I2C protocol](https://www.youtube.com/watch?v=EAeuxjtkumM)
+* [Display custom characters on LCD](https://www.youtube.com/watch?v=bjblQqfjdWM&t=304s)
+* [More about displaying custom characters on LCD](https://maxpromer.github.io/LCD-Character-Creator/)
+* [Use the 4-digit 7-segment display - how the 12 pins work](https://www.youtube.com/watch?v=iZI1GjCvIiw&t=490s)
+* [Useful library for the RTC module - instructions](https://github.com/JChristensen/DS3232RTC)
+* [Instructions for using the _**LiquidCrystal_I2C**_ library](https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library)
+* [Musical notes of the Nokia song played by the Buzzer](https://github.com/robsoncouto/arduino-songs/blob/master/nokia/nokia.ino)
+* [Another example of Arduino timer](https://www.youtube.com/watch?v=nLfRUNcb0ZQ)
