@@ -28,7 +28,7 @@ Below you can see the circuit design made in [Tinkercad](https://www.tinkercad.c
 ![Circuit design](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Kitchen%20Timer%20and%20Real%20Time%20Clock.png)
 #### Architectural Diagram
 This diagram made with [diagrams.net](https://app.diagrams.net/) shows the main connections in the architectural design:
-![Architectural Diagram](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Architectural%20Diagram.png)
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Architectural%20Diagram.png" width="600" height="400">
 ### Make the Hardware Design
 #### Core Components
 Essential components for **hardware design**:
