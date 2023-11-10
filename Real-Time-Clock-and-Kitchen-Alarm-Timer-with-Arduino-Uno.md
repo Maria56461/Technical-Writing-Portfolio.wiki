@@ -11,11 +11,11 @@ _Read Time: 8-10 minutes_
 2. [Make the Hardware Design](#Make-the-Hardware-Design)<br>
    2.1 [Core Components](#Core-Components)<br>
    2.2 [Steps](#Steps)<br>
-   2.3 [Result](#Result)
+   2.3 [Result after Hardware Design](#Result-after-Hardware-Design)
 3. [Make the Software Design](#Make-the-Software-Design)<br>
    3.1 [Prerequisites](#Prerequisites)<br>
    3.2 [Steps](#Steps)<br>
-   3.3 [Result](#Result)<br>
+   3.3 [Result after Software Design](#Result-after-Software-Design)<br>
    3.4 [Example](#Example)
 4. [Additional Scheme and Online Materials](#Additional-Scheme-and-Online-Materials)<br>
    4.1 [Electronic Design](#Electronic-Design)<br>
@@ -62,7 +62,7 @@ Essential components for **hardware design**:
      * a **4-digit 7-segment display** that shows the countdown when the timer function is activated
 > This display has 12 pins - one of the pins is unused, pins A-G are for each of the 7 segments of a digit, and pins D1-D4 are for indicating the status of each of the 4 digits (if that digit displays something, the corresponding pin will be set on _LOW_, otherwise it will be set on _HIGH_).
 
-#### Result
+#### Result after Hardware Design
 This is how your project should look like after the hardware design is done.<br><br> 
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-1.jpeg" width="400" height="266">
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-2.jpeg" width="400" height="266">
@@ -71,7 +71,7 @@ This is how your project should look like after the hardware design is done.<br>
 ### Make the Software Design
 #### Prerequisites
 #### Steps
-#### Result
+#### Result after Software Design
 This is how your project should look like after both the hardware and software design are done.<br><br> 
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-1.jpeg" width="400" height="266">
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/software-design-2.jpeg" width="400" height="266"><br>
