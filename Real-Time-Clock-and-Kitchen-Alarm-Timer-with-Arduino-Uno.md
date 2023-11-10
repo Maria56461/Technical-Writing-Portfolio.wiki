@@ -12,7 +12,8 @@ The timer function is started by pressing a button. The timer is built using a _
 Once the time has elapsed, the _**buzzer**_ will play an alarm melody and an animated message will be displayed on the LCD to let the user know that the cooker can be turned off. The timer can be **reset** any number of times by pressing a button. 
 
 #### Tinkercad overview
-Below you can see the circuit diagram made in [Tinkercad](https://www.tinkercad.com/).
+Below you can see the circuit design made in [Tinkercad](https://www.tinkercad.com/).
 
+[Circuit design](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Kitchen%20Timer%20and%20Real%20Time%20Clock.png)
 
 
