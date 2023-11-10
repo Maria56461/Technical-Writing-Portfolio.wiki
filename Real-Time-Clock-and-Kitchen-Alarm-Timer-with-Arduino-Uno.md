@@ -36,7 +36,7 @@ Essential components for **hardware design**:
 * 22 male-to-male wires to connect timer display, buzzer and buttons
 * 8 female-to-male wires for connecting the RTC module and LCD
 #### Electronic Design
-
+![Electronic Design](
 
 ### Architectural Details
 The following picture shows the architectural diagram of the project.<br><br>Directly to the **Arduino board** I connected a **Breadboard**, an **LCD** and a battery powered **Real Time Clock** (RTC) module. This module, once correctly set at the first use, can keep the correct time at the next uses even if the Arduino board is disconnected from the PC. Both the RTC module and the LCD use the **I2C protocol**, which makes connection to the board much easier and brings the advantage of pin saving.<br><br>To the Breadboard I connected 4 **buttons**, a **piezo buzzer** and a **4-digit 7-segment display** that shows the countdown when the timer function is activated. This display has 12 pins (one of the pins is unused, pins A-G are for each of the 7 segments of a digit, and pins D1-D4 are for indicating the status of each of the 4 digits- if that digit displays something, the corresponding pin will be set on _LOW_, otherwise it will be set on _HIGH_).
