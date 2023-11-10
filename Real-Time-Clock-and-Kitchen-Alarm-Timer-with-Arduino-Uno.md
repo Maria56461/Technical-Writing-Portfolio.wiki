@@ -3,26 +3,31 @@ _by Maria-Alexandra Barbu_
 _Read Time: 8-10 minutes_
 
 ## Table of Contents
-1. [Key Features and General Information](#Key-Features-and-General-Information)<br>
-   1.1 [Main Features and Use Cases](#Main-Features-and-Use-Cases)<br>
-   1.2 [Tinkercad overview](#Tinkercad-overview)
-2. [Hardware Design Details](#Hardware-Design-Details)<br>
+1. [General Information and Key Features](#General-Information-and-Key-Features)<br>
+   1.1 [Introductory Information](#Introductory-Information)<br>
+   1.2 [Main Features](#Main-Features)<br>
+   1.3 [Tinkercad overview](#Tinkercad-overview)<br>
+   1.4 [Architectural Diagram](#Architectural-Diagram)
+2. [Make the Hardware Design](#Make-the-Hardware-Design)<br>
    2.1 [Core Components](#Core-Components)<br>
-   2.2 [Electronic Design](#Electronic-Design)
-2. [Architectural Details](#Architectural-Details)
+   2.2 [Steps](#Steps)<br>
+   2.3 [Electronic Design](#Electronic-Design)
+2. [Make the Hardware Design](#Architectural-Details)
 
-### Key Features and General Information
-#### Main Features and Use Cases
-This project creates a **real-time clock** that also functions as a **timer with alarm** - a kitchen object useful to measure cooking time and always have an accurate time perception. As long as the _**Turn_On**_/_**Reset**_ button of the timer is not pressed, the _**LCD**_ displays the hour, minute, second, day, month and year in real time.<br><br>
-The timer function is started by pressing a button. The timer is built using a _**7-segment 4-digit display**_, so it can measure the passage of up to 9999 seconds, or almost 3 hours (enough to perform its kitchen timer functionality). It can be adjusted to count as many seconds as desired using the two "plus" and "minus" buttons (in default mode, it counts 60 seconds).<br><br>
-Once the time has elapsed, the _**buzzer**_ will play an alarm melody and an animated message will be displayed on the LCD to let the user know that the cooker can be turned off. The timer can be **reset** any number of times by pressing a button. 
+### General Information and Key Features
+#### Introductory Information
+You will learn how to create your own **real-time clock** that also functions as a **timer with alarm** - a kitchen object useful to measure cooking time and always have an accurate time perception.<br><br> Project **difficulty**: _**Intermediate**_ - requires familiarity with [**Arduino**](https://www.arduino.cc/en/software) electronic platform, [**Tinkercad**](https://www.tinkercad.com/), [**Eagle**](https://www.autodesk.com/products/eagle/overview?term=1-YEAR&tab=subscription) (preferred but not mandatory), **C++** programming skills and basic **electronics** knowledge.  
+#### Main Features
+1. As long as the _**Turn_On**_/_**Reset**_ button of the timer is not pressed, the _**LCD**_ displays the hour, minute, second, day, month and year in real time.
+2. The timer function is started by pressing a button. The timer is built using a _**7-segment 4-digit display**_, so it can measure the passage of up to 9999 seconds, or almost 3 hours (enough to perform its kitchen timer functionality). It can be adjusted to count as many seconds as desired using the two "plus" and "minus" buttons (in default mode, it counts 60 seconds).
+3. Once the time has elapsed, the _**buzzer**_ will play an alarm melody and an animated message will be displayed on the LCD to let the user know that the cooker can be turned off. The timer can be **reset** any number of times by pressing a button. 
 
 #### Tinkercad overview
 Below you can see the circuit design made in [Tinkercad](https://www.tinkercad.com/).
 
 ![Circuit design](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Kitchen%20Timer%20and%20Real%20Time%20Clock.png)
-
-### Hardware Design Details
+#### Architectural Diagram
+### Make the Hardware Design
 #### Core Components
 Essential components for **hardware design**:
 
@@ -35,8 +40,9 @@ Essential components for **hardware design**:
 * 4 push buttons
 * 22 male-to-male wires to connect timer display, buzzer and buttons
 * 8 female-to-male wires for connecting the RTC module and LCD
-#### Electronic Design
-![Electronic Design](
-
-### Architectural Details
+#### Steps
 The following picture shows the architectural diagram of the project.<br><br>Directly to the **Arduino board** I connected a **Breadboard**, an **LCD** and a battery powered **Real Time Clock** (RTC) module. This module, once correctly set at the first use, can keep the correct time at the next uses even if the Arduino board is disconnected from the PC. Both the RTC module and the LCD use the **I2C protocol**, which makes connection to the board much easier and brings the advantage of pin saving.<br><br>To the Breadboard I connected 4 **buttons**, a **piezo buzzer** and a **4-digit 7-segment display** that shows the countdown when the timer function is activated. This display has 12 pins (one of the pins is unused, pins A-G are for each of the 7 segments of a digit, and pins D1-D4 are for indicating the status of each of the 4 digits- if that digit displays something, the corresponding pin will be set on _LOW_, otherwise it will be set on _HIGH_).
+#### Electronic Design
+For a better understanding of the project architecture, take a look at the electronic design as it can be made with [Eagle](https://www.autodesk.com/products/eagle/overview?term=1-YEAR&tab=subscription).
+![Electronic Design](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Electronic%20Design.png)
+
