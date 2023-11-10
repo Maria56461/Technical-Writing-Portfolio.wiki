@@ -73,7 +73,7 @@ This is how your project should look like after the hardware design is done.<br>
 #### Steps
 #### Result
 #### Example
-[Here](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Real_Time_Clock_and_Kitchen_Alarm_Timer.ino) is an example of software implementation, but I strongly recommend trying to do it by yourself first. 
+[Here](https://github.com/Maria56461/Arduino-Real-Time-Clock-and-Kitchen-Alarm-Timer/blob/main/Real_Time_Clock_and_Kitchen_Alarm_Timer.ino) is an example of software implementation, but I strongly recommend trying to do it by yourself first. 
 ### Additional Scheme and Online Materials
 #### Electronic Design
 For a better understanding of the project architecture, take a look at the electronic design as it can be made with [Eagle](https://www.autodesk.com/products/eagle/overview?term=1-YEAR&tab=subscription).
