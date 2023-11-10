@@ -60,9 +60,9 @@ Essential components for **hardware design**:
 
 #### Result
 This is how your project should look like after the hardware design is done.<br><br> 
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-1.jpeg" width="600" height="400">
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-2.jpeg" width="600" height="400">
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-3.jpeg" width="450" height="600">
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-1.jpeg" width="400" height="266">
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-2.jpeg" width="400" height="266">
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Hardware-result-3.jpeg" width="300" height="400">
 
 ### Make the Software Design
 ### Additional Scheme and Online Materials
