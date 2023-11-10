@@ -70,6 +70,13 @@ This is how your project should look like after the hardware design is done.<br>
 
 ### Make the Software Design
 #### Prerequisites
+To build the software design and run the code, you will need:
+   * [**Arduino IDE**](https://www.arduino.cc/en/software)
+   * [**Tinkercad**](https://www.tinkercad.com/) account
+
+You also need the following libraries:
+* _**LiquidCrystal_I2C**_ –> library containing functions for using the LCD
+* _**DS3232RTC**_–> library containing functions for using the RTC module
 #### Steps
 #### Result after Software Design
 This is how your project should look like after both the hardware and software design are done.<br><br> 
@@ -82,6 +89,10 @@ After the hardware and software implementation, I got an **extremely accurate cl
 > When the RTC module is used for the first time, it must be set to the correct hour, minute, second, day, month and year. It must be set using the instructions:<br>
 `setTime(oră, minut, secundă, zi, lună, an)`<br>
 `myRTC.set(now())`
+
+Improvements ideas:
+   * make the clock and timer functions available simultaneously
+   * add a temperature sensor to also display the temperature on the LCD
 
 #### Example
 [Here](https://github.com/Maria56461/Arduino-Real-Time-Clock-and-Kitchen-Alarm-Timer/blob/main/Real_Time_Clock_and_Kitchen_Alarm_Timer.ino) is an example of software implementation, but I strongly recommend trying to do it by yourself first. 
