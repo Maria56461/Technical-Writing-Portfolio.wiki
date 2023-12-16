@@ -3,7 +3,7 @@ _by Maria-Alexandra Barbu_
 _Read Time:  minutes_
 
 ## Table of Contents
-1. [What is Netflix?](#What-is-Netflix?)<br>
+1. [What is Netflix?](#what-is-netflix)<br>
    1.1 [Introductory Information](#Introductory-Information)<br>
    1.2 [Main Features](#Main-Features)<br>
    1.3 [Tinkercad overview](#Tinkercad-overview)<br>
