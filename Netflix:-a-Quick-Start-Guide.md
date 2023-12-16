@@ -1,3 +1,5 @@
+> Disclaimer: This is an example of software documentation and help content on GitHub Wiki for Maria's Technical Writing Portfolio. Maria is not affiliated with Netflix in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of December 16, 2023.
+
 _by Maria-Alexandra Barbu_
 
 _Read Time:  minutes_
@@ -27,4 +29,6 @@ A monthly [subscription fee](https://www.netflix.com/signup/planform) grants use
 With original content (created by Netflix itself) and many other key features, Netflix has emerged as a significant force in shaping global content consumption habits. 
 
 #### Main Features
+Subscribers can take full advantage of the following Netflix benefits:
+*  possibility to create multiple profiles within a single account
 
