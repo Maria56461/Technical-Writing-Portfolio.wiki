@@ -38,7 +38,7 @@ Subscribers can take full advantage of the following Netflix benefits:
 * possibility for parents to **restrict** their kids' **access to certain content**
 * smooth viewing flow (next episode of a TV show is automatically lined up)
 * content **variety**
-* multi-device accessibility
+* **multi-device accessibility**
 * possibility for users to [rate](https://help.netflix.com/en/node/9898?q=How%20to%20rate%20TV%20shows%20and%20movies) the content already viewed
 
 
