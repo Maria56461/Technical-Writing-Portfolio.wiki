@@ -31,13 +31,14 @@ With original content (created by Netflix itself) and many other key features, N
 #### Main Features
 Subscribers can take full advantage of the following Netflix benefits:
 * possibility to create **multiple profiles** within a single account
-* **personalized recommendations** and **watch histories** for each user
-* access to **original TV shows and movies** (examples: _Stranger Things_, _The Crown_, _Money Heist_, _Narcos_)
+* [**personalized recommendations**](https://help.netflix.com/en/node/100639?q=How%20Netflix%E2%80%99s%20Recommendations%20System%20Works) and **watch histories** for each user
+* access to [**original TV shows and movies**](https://en.wikipedia.org/wiki/List_of_Netflix_original_programming) (examples: _Stranger Things_, _The Crown_, _Money Heist_, _Narcos_)
 * **no interruptions** from advertisements
 * **offline viewing** (movies can be downloaded)
 * possibility for parents to **restrict** their kids' **access to certain content**
 * smooth viewing flow (next episode of a TV show is automatically lined up)
 * content **variety**
 * multi-device accessibility
+* possibility for users to [rate](https://help.netflix.com/en/node/9898?q=How%20to%20rate%20TV%20shows%20and%20movies) the content already viewed
 
 
