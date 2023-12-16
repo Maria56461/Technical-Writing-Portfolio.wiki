@@ -22,11 +22,9 @@ _Read Time:  minutes_
 ### What is Netflix?
 #### Introductory Information
 [Netflix](https://www.netflix.com/browse) stands out as a leading **streaming service** globally, offering a wide variety of movies and TV shows to its subscribers all around the world.
-Viewers have the flexibility to enjoy content across different genres (such as drama, comedy, romance, horror, science fiction, documentary, thriller, action and more) on their internet-connected devices (including PCs, smartphones, tablets, and smart TVs). 
+Viewers have the flexibility to enjoy content across different genres (such as drama, comedy, romance, horror, science fiction, documentary, thriller, action and more) on their internet-connected devices (including PCs, smartphones, tablets, and smart TVs).<br><br>
 A monthly [subscription fee](https://www.netflix.com/signup/planform) grants users access to the entire content library, enabling them to stream as many TV shows or movies as they desire.
 With original content (created by Netflix itself) and many other key features, Netflix has emerged as a significant force in shaping global content consumption habits. 
 
-
-<br><br>
-You will learn how to create your own **real-time clock** that also functions as a **timer with alarm** - a kitchen object useful to measure cooking time and always have an accurate time perception.<br><br> Project **difficulty**: _**Intermediate**_ - requires familiarity with [**Arduino**](https://www.arduino.cc/en/software) electronic platform, [**Tinkercad**](https://www.tinkercad.com/), [**Eagle**](https://www.autodesk.com/products/eagle/overview?term=1-YEAR&tab=subscription) (preferred but not mandatory), **C++** programming skills and basic **electronics** knowledge.  
 #### Main Features
+
