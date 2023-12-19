@@ -9,9 +9,9 @@ _Read Time:  minutes_
    1.1 [Introductory Information](#Introductory-Information)<br>
    1.2 [Main Features](#Main-Features)
 2. [Search Movies or TV Shows on Netflix](#Search-Movies-or-TV-Shows-on-Netflix)<br>
-   2.1 [Core Components](#Core-Components)<br>
+   2.1 [Prerequisites](#Prerequisites)<br>
    2.2 [Steps](#Steps)<br>
-   2.3 [Result after Hardware Design](#Result-after-Hardware-Design)
+   2.3 [Example](#Example)
 3. [Make the Software Design](#Make-the-Software-Design)<br>
    3.1 [Prerequisites](#Prerequisites)<br>
    3.2 [Steps](#Steps)<br>
@@ -44,4 +44,5 @@ Subscribers can take full advantage of the following Netflix benefits:
 * possibility for users to [rate](https://help.netflix.com/en/node/9898?q=How%20to%20rate%20TV%20shows%20and%20movies) the content already viewed
 
 ### Search Movies or TV Shows on Netflix
+
 
