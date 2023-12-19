@@ -133,4 +133,7 @@ To help Netflix suggest higher quality and more personalized recommendations, ra
 #### Prerequisites (4)
 Follow the steps described in [Prerequisites (1)](#prerequisites-1).
 #### Steps (4)
+1. Place the cursor over your profile icon in the top right corner of the homepage
+2. Click on _**Manage Profiles**_
+3. Click on _**Add Profile**_
 
