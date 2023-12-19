@@ -75,7 +75,7 @@ To make use of the numerous search options provided by Netflix and find movies e
    if your preferred **search criteria** is **the name of an actor or director**<br>
    OR<br>
    if you already perfectly know the **title** of the movie or TV show you are seeking (or at least some keywords included in the title):<br>
-      1. bla
-      2. bla
+      1. click on the _**Search**_ icon in the top right corner
+      2. type in the search keyword(s)
 #### Example
 
