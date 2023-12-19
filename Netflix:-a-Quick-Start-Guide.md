@@ -58,5 +58,7 @@ To make use of the numerous search options provided by Netflix and find movies e
 ##### _Netflix personalized recommendations on the homepage_
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/4.png" width="640" height="360">
 
+2. To refine your Netflix search based on your preferences, click on the tabs labeled "_**TV Shows**_", "**_Movies_**" or "_**New & Popular**_" to focus exclusively on **TV shows**, **movies** or **recently released and popular** content. This approach helps you narrow down the suggestions provided by Netflix. 
+
 #### Example
 
