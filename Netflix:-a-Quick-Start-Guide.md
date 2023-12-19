@@ -68,5 +68,7 @@ To make use of the numerous search options provided by Netflix and find movies e
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Tabs.png" width="1700" height="190"> <br>
 
 3. If you wish to make your search even more specific, within the _**TV Shows**_ or _**Movies**_ section you have the option to choose a particular **genre** from a diverse selection. 
+##### _Netflix genre variety_
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Genuri.png" width="1300" height="250"> <br>
 #### Example
 
