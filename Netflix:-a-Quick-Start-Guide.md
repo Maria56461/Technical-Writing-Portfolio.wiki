@@ -49,7 +49,10 @@ To make use of the numerous search options provided by Netflix and find movies e
 1. Install Netflix app on your device - [How to download the Netflix app](https://help.netflix.com/en/node/101653)
 2. Create your account choosing the preferred subscription type and payment method - [How to sign up for Netflix](https://help.netflix.com/en/node/112419)
 3. Sign in to your account 
+4. Choose the desired profile (placing the cursor over the top right icon)
 
 #### Steps
+1. If you are not sure which movies are available on Netflix and which ones you want to watch, you can get inspired by Netflix recommendations while **scrolling down** in the **Home tab**. They are personalized and sorted by various categories. 
+
 #### Example
 
