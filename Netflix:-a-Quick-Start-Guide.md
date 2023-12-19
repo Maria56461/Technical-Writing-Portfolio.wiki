@@ -2,7 +2,7 @@
 
 _by Maria-Alexandra Barbu_
 
-_Read Time:  minutes_
+_Read Time: 6-7 minutes_
 
 ## Table of Contents
 1. [What is Netflix?](#what-is-netflix)<br>
