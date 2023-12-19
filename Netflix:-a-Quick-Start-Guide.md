@@ -8,7 +8,7 @@ _Read Time:  minutes_
 1. [What is Netflix?](#what-is-netflix)<br>
    1.1 [Introductory Information](#Introductory-Information)<br>
    1.2 [Main Features](#Main-Features)
-2. [Make the Hardware Design](#Make-the-Hardware-Design)<br>
+2. [Search Movies or TV Shows on Netflix](#Search-Movies-or-TV-Shows-on-Netflix)<br>
    2.1 [Core Components](#Core-Components)<br>
    2.2 [Steps](#Steps)<br>
    2.3 [Result after Hardware Design](#Result-after-Hardware-Design)
@@ -26,9 +26,9 @@ _Read Time:  minutes_
 [Netflix](https://www.netflix.com/browse) stands out as a leading **streaming service** globally, offering a wide variety of movies and TV shows to its subscribers all around the world.
 Viewers have the flexibility to enjoy content across different genres (such as drama, comedy, romance, horror, science fiction, documentary, thriller, action and more) on their internet-connected devices (including PCs, smartphones, tablets, and smart TVs).<br><br>
 A monthly [subscription fee](https://www.netflix.com/signup/planform) grants users access to the entire content library, enabling them to stream as many TV shows or movies as they desire.
-With original content (created by Netflix itself) and many other key features, Netflix has emerged as a significant force in shaping global content consumption habits.<br><br>
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/what_is_netflix.png" width="400" height="266">
-![Imagine Netflix](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/what_is_netflix.png)
+With original content (created by Netflix itself) and many other key features, Netflix has emerged as a significant force in shaping global content consumption habits.
+##### _Image source:_ [_What is Netflix?_](https://help.netflix.com/ro/node/412)
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/what_is_netflix.png" width="640" height="360">
 
 #### Main Features
 Subscribers can take full advantage of the following Netflix benefits:
@@ -43,4 +43,5 @@ Subscribers can take full advantage of the following Netflix benefits:
 * **multi-device accessibility**
 * possibility for users to [rate](https://help.netflix.com/en/node/9898?q=How%20to%20rate%20TV%20shows%20and%20movies) the content already viewed
 
+### Search Movies or TV Shows on Netflix
 
