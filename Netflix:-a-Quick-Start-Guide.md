@@ -45,6 +45,10 @@ Subscribers can take full advantage of the following Netflix benefits:
 
 ### Search Movies or TV Shows on Netflix
 #### Prerequisites
+To make use of the numerous search options provided by Netflix and find movies effectively, follow these steps:
+1. Install Netflix app on your device - [How to download the Netflix app](https://help.netflix.com/en/node/101653)
+2. Create your account choosing the preferred subscription type and payment method - [How to sign up for Netflix](https://help.netflix.com/en/node/112419)
+3. Sign in to your account 
 
 #### Steps
 #### Example
