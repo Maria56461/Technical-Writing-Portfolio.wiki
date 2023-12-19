@@ -12,14 +12,12 @@ _Read Time:  minutes_
    2.1 [Prerequisites](#Prerequisites)<br>
    2.2 [Steps](#Steps)<br>
    2.3 [Example](#Example)
-3. [Make the Software Design](#Make-the-Software-Design)<br>
+3. [Watch a Movie or TV Show on Netflix](#Watch-a-Movie-or-TV-Show-on-Netflix)<br>
    3.1 [Prerequisites](#Prerequisites)<br>
-   3.2 [Steps](#Steps)<br>
-   3.3 [Result after Software Design](#Result-after-Software-Design)<br>
-   3.4 [Example](#Example)
-4. [Additional Scheme and Online Materials](#Additional-Scheme-and-Online-Materials)<br>
-   4.1 [Electronic Design](#Electronic-Design)<br>
-   4.2 [Recommended Online Materials](#Recommended-Online-Materials)
+   3.2 [Steps](#Steps)
+4. [Rate a Movie or TV Show on Netflix](#Rate-a-Movie-or-TV-Show-on-Netflix)<br>
+   4.1 [Prerequisites](#Prerequisites)<br>
+   4.2 [Steps](#Steps)
 
 ### What is Netflix?
 #### Introductory Information
@@ -89,10 +87,15 @@ To make use of the numerous search options provided by Netflix and find movies e
    <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/search_by_language.png" width="1000" height="130">
    
 #### Example
-The table shows examples of how to use the Netflix _**Search**_ icon <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/search_icon1.jpg" width="18" height="18"> (step 2)
+The table shows examples of how to use the Netflix _**Search**_ icon <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/search_icon1.jpg" width="18" height="18"> (step 2).
 | Search Criteria | Search Terms - Examples|
  --- | ---
 | Title of the Movie or TV Show | "_**Forrest Gump**_", "_**Anne with an E**_", "_**Shéhérazade**_" |
 | Genre | _**Action**_, _**Classics**_, _**Fantasy**_, _**Dramas**_, _**Horror**_ |
 | Name of an Actor/Director | **David Fincher**, **Claire Foy**, **Millie Bobby Brown** |
+
+### Watch a Movie or TV Show on Netflix
+#### Prerequisites
+
+
 
