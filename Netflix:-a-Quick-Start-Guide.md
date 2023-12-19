@@ -44,5 +44,8 @@ Subscribers can take full advantage of the following Netflix benefits:
 * possibility for users to [rate](https://help.netflix.com/en/node/9898?q=How%20to%20rate%20TV%20shows%20and%20movies) the content already viewed
 
 ### Search Movies or TV Shows on Netflix
+#### Prerequisites
 
+#### Steps
+#### Example
 
