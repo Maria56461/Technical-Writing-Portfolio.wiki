@@ -18,6 +18,12 @@ _Read Time:  minutes_
 4. [Rate a Movie or TV Show on Netflix](#Rate-a-Movie-or-TV-Show-on-Netflix)<br>
    4.1 [Prerequisites (3)](#prerequisites-3)<br>
    4.2 [Steps (3)](#steps-3)
+5. [Create a profile for kids on Netflix](#Create-a-profile-for-kids-on-Netflix)<br>
+   5.1 [Summary](#Summary)<br>
+   5.2 [Prerequisites (4)](#prerequisites-4)<br>
+   5.3 [Steps (4)](#steps-4)<br>
+   5.4 [Result](#Result)
+
 
 ### What is Netflix?
 #### Introductory Information
@@ -116,5 +122,15 @@ To help Netflix suggest higher quality and more personalized recommendations, ra
    ##### _Rating a movie or a TV show on Netflix_
    <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Rating.png" width="500" height="440">
 
-
+### Create a profile for kids on Netflix
+#### Summary
+[Creating a kids profile on Netflix](https://help.netflix.com/en/node/114275) for your child offers several benefits, including:
+* **age-appropriate** content (safe viewing environment in which games and mature contents are filtered out)
+* **parental controls** - parents are allowed to set time limits and viewing restrictions based on content maturity levels
+* **personalized recommendations** of **child-friendly content** only
+* **customized** profile settings
+* **educational TV shows and documentaries** for children that can easily be found and organized
+#### Prerequisites (4)
+Follow the steps described in [Prerequisites (1)](#prerequisites-1).
+#### Steps (4)
 
