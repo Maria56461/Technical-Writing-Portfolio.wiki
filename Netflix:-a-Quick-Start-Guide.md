@@ -9,12 +9,12 @@ _Read Time:  minutes_
    1.1 [Introductory Information](#Introductory-Information)<br>
    1.2 [Main Features](#Main-Features)
 2. [Search Movies or TV Shows on Netflix](#Search-Movies-or-TV-Shows-on-Netflix)<br>
-   2.1 [Prerequisites](#Prerequisites)<br>
-   2.2 [Steps](#Steps)<br>
+   2.1 [Prerequisites (1)](#prerequisites-1)<br>
+   2.2 [Steps (1)](#steps-1)<br>
    2.3 [Example](#Example)
 3. [Watch a Movie or TV Show on Netflix](#Watch-a-Movie-or-TV-Show-on-Netflix)<br>
-   3.1 [Prerequisites](#Prerequisites)<br>
-   3.2 [Steps](#Steps)
+   3.1 [Prerequisites (2)](#prerequisites-2)<br>
+   3.2 [Steps (2)](#steps-2)
 4. [Rate a Movie or TV Show on Netflix](#Rate-a-Movie-or-TV-Show-on-Netflix)<br>
    4.1 [Prerequisites](#Prerequisites)<br>
    4.2 [Steps](#Steps)
@@ -42,14 +42,14 @@ Subscribers can take full advantage of the following Netflix benefits:
 * possibility for users to [rate](https://help.netflix.com/en/node/9898?q=How%20to%20rate%20TV%20shows%20and%20movies) the content already viewed
 
 ### Search Movies or TV Shows on Netflix
-#### Prerequisites
+#### Prerequisites (1)
 To make use of the numerous search options provided by Netflix and find movies effectively, follow these steps:
 1. Install Netflix app on your device - [How to download the Netflix app](https://help.netflix.com/en/node/101653)
 2. Create your account choosing the preferred subscription type and payment method - [How to sign up for Netflix](https://help.netflix.com/en/node/112419)
 3. Sign in to your account 
 4. Choose the desired profile (placing the cursor over the top right icon)
 
-#### Steps
+#### Steps (1)
 1. If you are not sure which movies are available on Netflix and which ones you want to watch:
       1. You can get inspired by Netflix **recommendations** while **scrolling down** in the **Home tab**. They are personalized and sorted by various categories. 
          ##### _Netflix homepage_
@@ -95,7 +95,10 @@ The table shows examples of how to use the Netflix _**Search**_ icon <img src="h
 | Name of an Actor/Director | **David Fincher**, **Claire Foy**, **Millie Bobby Brown** |
 
 ### Watch a Movie or TV Show on Netflix
-#### Prerequisites
+#### Prerequisites (2)
+Follow the steps described in [Prerequisites (1)](#prerequisites-1) and [search for the movie or TV show](#Search-Movies-or-TV-Shows-on-Netflix) you would like to watch. 
+#### Steps (2)
+
 
 
 
