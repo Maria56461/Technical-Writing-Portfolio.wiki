@@ -22,8 +22,6 @@ _Read Time:  minutes_
    5.1 [Summary](#Summary)<br>
    5.2 [Prerequisites (4)](#prerequisites-4)<br>
    5.3 [Steps (4)](#steps-4)<br>
-   5.4 [Result](#Result)
-
 
 ### What is Netflix?
 #### Introductory Information
@@ -143,7 +141,13 @@ Follow the steps described in [Prerequisites (1)](#prerequisites-1).
    <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/2.png" width="800" height="350">
 5. Click on _**Continue**_
    > At this point, you should identify your new kids profile. It has a specific logo on the corresponding icon.
-   ##### _Naming a new profile on Netflix_
-   <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/2.png" width="800" height="350">
+   ##### _Created profiles in a Netflix account_
+   <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Profiles.png" width="700" height="250">
 6. Click on _**Done**_
+7. Open the created profile by clicking on its icon
 
+> _**NOTE**_: You can create a maximum of **five** profiles in the same account.
+
+> _**NOTE**_: To refresh, [sign out](https://help.netflix.com/en/node/128180) of your device and sign back in.
+
+> _**Disclaimer: This is an example of software documentation and help content on GitHub Wiki for Maria's Technical Writing Portfolio. Maria is not affiliated with Netflix in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of December 16, 2023.**_
