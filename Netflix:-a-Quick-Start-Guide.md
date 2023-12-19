@@ -136,4 +136,12 @@ Follow the steps described in [Prerequisites (1)](#prerequisites-1).
 1. Place the cursor over your profile icon in the top right corner of the homepage
 2. Click on _**Manage Profiles**_
 3. Click on _**Add Profile**_
+   ##### _Adding a new profile on Netflix_
+   <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/1.png" width="800" height="350">
+4. Enter the name of the profile. Select _**Kids**_
+   ##### _Naming a new profile on Netflix_
+   <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/2.png" width="800" height="350">
+5. Click on _**Continue**_
+> At this point, you should identify your new kids profile. It has a specific logo on the corresponding icon. 
+6. Click on _**Done**_
 
