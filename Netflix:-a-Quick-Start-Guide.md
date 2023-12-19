@@ -99,7 +99,7 @@ The table shows examples of how to use the Netflix _**Search**_ icon <img src="h
 Follow the steps described in [Prerequisites (1)](#prerequisites-1) and [search for the movie or TV show](#Search-Movies-or-TV-Shows-on-Netflix) you would like to watch. 
 #### Steps (2)
 1. Place the cursor over the icon of the movie or TV show you would like to watch
-2. To get **more info** about the movie or TV show, click on the down arrow on the right side of the icon
+2. **Optional**: to get **more info** about the movie or TV show, click on the down arrow on the icon
    ##### _Getting detailed information about a movie or TV show on Netflix_
    <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/5.png" width="1000" height="440">
 3. Click on _**Play**_ button 
@@ -111,8 +111,10 @@ Follow the steps described in [Prerequisites (2)](#prerequisites-2) and [watch t
 To help Netflix suggest higher quality and more personalized recommendations, rate as many of the movies and series you watch as possible:
 1. After watching a movie or TV show, click on _**Back to Browse **_ 
 2. Place the cursor on the icon of the movie or TV show that you have just watched
-3. Place the cursor on the _**Thumbs Up**_ icon
+3. Place the cursor on the _**Thumbs Up**_ icon <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Thumbs_Up.png" width="20" height="20">
 4. Click on the icon of your rating option (_**Not for me**_, _**I like this**_ or _**Love this!**_)
+   ##### _Rating a movie or a TV show on Netflix_
+   <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Rating.png" width="500" height="440">
 
 
 
