@@ -85,7 +85,7 @@ To make use of the numerous search options provided by Netflix and find movies e
       3. choose the desired language by clicking on the **down arrow** in the _**English**_ box
 
    You can **sort** the results in alphabetical order, reverse alphabetical order or by the year of release (newest to oldest). Choose one of these sorting criteria by clicking on the down arrow in the _**Suggestions For You**_ box.
-   ##### _Searching for comedy movies or TV shows on Netflix_
+   ##### _Browsing by languages on Netflix_
    <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/search_by_language.png" width="1000" height="130">
    
 #### Example
