@@ -106,7 +106,13 @@ Follow the steps described in [Prerequisites (1)](#prerequisites-1) and [search 
 
 ### Rate a Movie or TV Show on Netflix
 #### Prerequisites (3)
+Follow the steps described in [Prerequisites (2)](#prerequisites-2) and [watch the movie or TV show](#Watch-a-Movie-or-TV-Show-on-Netflix) you would like to rate. 
 #### Steps (3)
+To help Netflix suggest higher quality and more personalized recommendations, rate as many of the movies and series you watch as possible:
+1. After watching a movie or TV show, click on _**Back to Browse **_ 
+2. Place the cursor on the icon of the movie or TV show that you have just watched
+3. Place the cursor on the _**Thumbs Up**_ icon
+4. Click on the icon of your rating option (_**Not for me**_, _**I like this**_ or _**Love this!**_)
 
 
 
