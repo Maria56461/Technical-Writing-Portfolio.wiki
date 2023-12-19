@@ -52,23 +52,30 @@ To make use of the numerous search options provided by Netflix and find movies e
 4. Choose the desired profile (placing the cursor over the top right icon)
 
 #### Steps
-1. If you are not sure which movies are available on Netflix and which ones you want to watch, you can get inspired by Netflix recommendations while **scrolling down** in the **Home tab**. They are personalized and sorted by various categories. 
-##### _Netflix homepage_
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/3.png" width="640" height="360"> <br>
-##### _Netflix personalized recommendations on the homepage_
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/4.png" title="Netflix personalized recommendations on the homepage" width="640" height="360"><br>
-
-2. To refine your Netflix search based on your preferences, click on the tabs labeled
-     * "_**TV Shows**_"
-     * "**_Movies_**" or
-     * "_**New & Popular**_" (this section might also be called "_**Recently Added**_", "**_Latest_**" or "_**New & Hot**_" depending on the device)
+1. If you are not sure which movies are available on Netflix and which ones you want to watch:
+      1. You can get inspired by Netflix recommendations while **scrolling down** in the **Home tab**. They are personalized and sorted by various categories. 
+         ##### _Netflix homepage_
+         <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/3.png" width="640" height="360"> <br>
+         ##### _Netflix personalized recommendations on the homepage_
+         <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/4.png" title="Netflix personalized recommendations on the homepage" width="640" height="360">
+      2. To refine your Netflix search based on your preferences, click on the tabs labeled
+           * "_**TV Shows**_"
+           * "**_Movies_**" or
+           * "_**New & Popular**_" (this section might also be called "_**Recently Added**_", "**_Latest_**" or "_**New & Hot**_" depending on the device)
    
-   to focus exclusively on **TV shows**, **movies** or **recently released and popular** content. This approach helps you narrow down the suggestions provided by Netflix.<br>Explore also ["_**My List**_"](https://help.netflix.com/en/node/10523) tab, where you will find movies and TV shows that you have personally included in your watchlist.
-##### _Netflix main tabs_
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Tabs.png" width="1700" height="190"> <br>
+         to focus exclusively on **TV shows**, **movies** or **recently released and popular** content. This approach helps you narrow down the suggestions provided by Netflix.<br>Explore also ["_**My List**_"](https://help.netflix.com/en/node/10523) tab, where you will find movies and TV shows that you have personally included in your watchlist.
+         ##### _Netflix main tabs_
+         <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Tabs.png" width="1700" height="190">
 
-3. If you wish to make your search even more specific, within the _**TV Shows**_ or _**Movies**_ section you have the option to choose a particular **genre** from a diverse selection. 
-##### _Netflix genre variety_
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Genuri.png" width="1300" height="250"> <br>
+      3. If you wish to make your search even more specific, within the _**TV Shows**_ or _**Movies**_ section you have the option to choose a particular **genre** from a diverse selection. 
+         ##### _Netflix genre variety_
+         <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Genuri.png" width="1300" height="250"><br>
+2. If you wish to search for **both movies and TV shows within a specific genre**<br>
+   OR<br>
+   if your preferred **search criteria** is **the name of an actor or director**<br>
+   OR<br>
+   if you already perfectly know the **title** of the movie or TV show you are seeking (or at least some keywords included in the title):<br>
+      1. bla
+      2. bla
 #### Example
 
