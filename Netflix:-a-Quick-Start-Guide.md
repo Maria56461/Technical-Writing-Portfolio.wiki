@@ -78,13 +78,13 @@ To make use of the numerous search options provided by Netflix and find movies e
       1. click on the _**Search**_ icon <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/search_icon1.jpg" width="18" height="18"> in the top right corner
       2. type in the search keyword(s)
          ##### _Searching for comedy movies or TV shows on Netflix_
-         <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Cautare.png" width="1782" height="90">
+         <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Cautare.png" width="1782" height="80">
 3. If you would rather search by **original language**, **dubbing language** or **subtitles language**:
       1. click on _**Browse by Languages**_ section situated at the top of the homepage
       2. select one of the three search criteria (_**Original Language**_, _**Dubbing**_ or _**Subtitles**_) by clicking on the **down arrow** in the _**Original Language**_ box
       3. choose the desired language by clicking on the **down arrow** in the _**English**_ box
 
-   You can **sort** the results in alphabetical order, reverse alphabetical order or by the year of release (newest to oldest). Choose one of these sorting criteria by clicking on the down arrow in the _**Sort by**_ box.
+   You can **sort** the results in alphabetical order, reverse alphabetical order or by the year of release (newest to oldest). Choose one of these sorting criteria by clicking on the down arrow in the _**Suggestions For You**_ box.
    
    
 #### Example
