@@ -142,6 +142,8 @@ Follow the steps described in [Prerequisites (1)](#prerequisites-1).
    ##### _Naming a new profile on Netflix_
    <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/2.png" width="800" height="350">
 5. Click on _**Continue**_
-> At this point, you should identify your new kids profile. It has a specific logo on the corresponding icon. 
+   > At this point, you should identify your new kids profile. It has a specific logo on the corresponding icon.
+   ##### _Naming a new profile on Netflix_
+   <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/2.png" width="800" height="350">
 6. Click on _**Done**_
 
