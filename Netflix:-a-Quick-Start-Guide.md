@@ -67,7 +67,7 @@ To make use of the numerous search options provided by Netflix and find movies e
          ##### _Netflix main tabs_
          <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Tabs.png" width="1700" height="190">
 
-      3. If you wish to make your search even more specific, within the _**TV Shows**_ or _**Movies**_ section you have the option to choose a particular **genre** from a diverse selection. 
+      3. If you wish to make your search even more specific, within the _**TV Shows**_ or _**Movies**_ section you have the option to choose a particular **genre** from a diverse selection by clicking on the **down arrow** in the _**Genres**_ box
          ##### _Netflix genre variety_
          <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Genuri.png" width="1300" height="250"><br>
 2. If you wish to search for **both movies and TV shows within a specific genre**<br>
@@ -77,5 +77,15 @@ To make use of the numerous search options provided by Netflix and find movies e
    if you already perfectly know the **title** of the movie or TV show you are seeking (or at least some keywords included in the title):<br>
       1. click on the _**Search**_ icon <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/search_icon1.jpg" width="18" height="18"> in the top right corner
       2. type in the search keyword(s)
+         ##### _Searching for comedy movies or TV shows on Netflix_
+         <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Netflix_Cautare.png" width="1782" height="90">
+3. If you would rather search by **original language**, **dubbing language** or **subtitles language**:
+      1. click on _**Browse by Languages**_ section situated at the top of the homepage
+      2. select one of the three search criteria (_**Original Language**_, _**Dubbing**_ or _**Subtitles**_) by clicking on the **down arrow** in the _**Original Language**_ box
+      3. choose the desired language by clicking on the **down arrow** in the _**English**_ box
+
+   You can **sort** the results in alphabetical order, reverse alphabetical order or by the year of release (newest to oldest). Choose one of these sorting criteria by clicking on the down arrow in the _**Sort by**_ box.
+   
+   
 #### Example
 
