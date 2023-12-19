@@ -91,13 +91,18 @@ The table shows examples of how to use the Netflix _**Search**_ icon <img src="h
 | Search Criteria | Search Terms - Examples|
  --- | ---
 | Title of the Movie or TV Show | "_**Forrest Gump**_", "_**Anne with an E**_", "_**Shéhérazade**_" |
-| Genre | _**Action**_, _**Classics**_, _**Fantasy**_, _**Dramas**_, _**Horror**_ |
+| Genre | **Action**, **Classics**, **Fantasy**, **Dramas**, **Horror** |
 | Name of an Actor/Director | **David Fincher**, **Claire Foy**, **Millie Bobby Brown** |
 
 ### Watch a Movie or TV Show on Netflix
 #### Prerequisites (2)
 Follow the steps described in [Prerequisites (1)](#prerequisites-1) and [search for the movie or TV show](#Search-Movies-or-TV-Shows-on-Netflix) you would like to watch. 
 #### Steps (2)
+1. Place the cursor over the icon of the movie or TV show you would like to watch
+2. To get **more info** about the movie or TV show, click on the down arrow on the right side of the icon
+   ##### _Getting detailed information about a movie or TV show on Netflix_
+   <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/5.png" width="1000" height="440">
+3. Click on _**Play**_ button 
 
 
 
