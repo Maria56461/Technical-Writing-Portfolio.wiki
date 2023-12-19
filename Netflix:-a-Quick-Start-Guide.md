@@ -64,6 +64,8 @@ To make use of the numerous search options provided by Netflix and find movies e
      * "_**New & Popular**_" (this section might also be called "_**Recently Added**_", "**_Latest_**" or "_**New & Hot**_" depending on the device)
    
    to focus exclusively on **TV shows**, **movies** or **recently released and popular** content. This approach helps you narrow down the suggestions provided by Netflix. 
+##### _Netflix homepage_
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/3.png" width="1811" height="250"> <br>
 
 #### Example
 
