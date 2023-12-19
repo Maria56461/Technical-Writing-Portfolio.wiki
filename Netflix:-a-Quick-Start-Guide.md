@@ -53,7 +53,7 @@ To make use of the numerous search options provided by Netflix and find movies e
 
 #### Steps
 1. If you are not sure which movies are available on Netflix and which ones you want to watch:
-      1. You can get inspired by Netflix recommendations while **scrolling down** in the **Home tab**. They are personalized and sorted by various categories. 
+      1. You can get inspired by Netflix **recommendations** while **scrolling down** in the **Home tab**. They are personalized and sorted by various categories. 
          ##### _Netflix homepage_
          <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/3.png" width="640" height="360"> <br>
          ##### _Netflix personalized recommendations on the homepage_
@@ -89,4 +89,10 @@ To make use of the numerous search options provided by Netflix and find movies e
    <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/search_by_language.png" width="1000" height="130">
    
 #### Example
+The table shows examples of how to use the Netflix _**Search**_ icon <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/search_icon1.jpg" width="18" height="18"> (step 2)
+| Search Criteria | Search Terms - Examples|
+ --- | ---
+| Title of the Movie or TV Show | "_**Forrest Gump**_", "_**Anne with an E**_", "_**Shéhérazade**_" |
+| Genre | _**Action**_, _**Classics**_, _**Fantasy**_, _**Dramas**_, _**Horror**_ |
+| Name of an Actor/Director | **David Fincher**, **Claire Foy**, **Millie Bobby Brown** |
 
