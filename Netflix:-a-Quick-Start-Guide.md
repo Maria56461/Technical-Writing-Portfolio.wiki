@@ -27,7 +27,7 @@ _Read Time:  minutes_
 Viewers have the flexibility to enjoy content across different genres (such as drama, comedy, romance, horror, science fiction, documentary, thriller, action and more) on their internet-connected devices (including PCs, smartphones, tablets, and smart TVs).<br><br>
 A monthly [subscription fee](https://www.netflix.com/signup/planform) grants users access to the entire content library, enabling them to stream as many TV shows or movies as they desire.
 With original content (created by Netflix itself) and many other key features, Netflix has emerged as a significant force in shaping global content consumption habits. 
-![Imagine Netflix](https://help.netflix.com/ro/node/412)
+![Imagine Netflix](https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/what_is_netflix.png)
 
 #### Main Features
 Subscribers can take full advantage of the following Netflix benefits:
