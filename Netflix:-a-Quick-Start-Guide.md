@@ -16,8 +16,8 @@ _Read Time:  minutes_
    3.1 [Prerequisites (2)](#prerequisites-2)<br>
    3.2 [Steps (2)](#steps-2)
 4. [Rate a Movie or TV Show on Netflix](#Rate-a-Movie-or-TV-Show-on-Netflix)<br>
-   4.1 [Prerequisites](#Prerequisites)<br>
-   4.2 [Steps](#Steps)
+   4.1 [Prerequisites (3)](#prerequisites-3)<br>
+   4.2 [Steps (3)](#steps-3)
 
 ### What is Netflix?
 #### Introductory Information
@@ -44,8 +44,8 @@ Subscribers can take full advantage of the following Netflix benefits:
 ### Search Movies or TV Shows on Netflix
 #### Prerequisites (1)
 To make use of the numerous search options provided by Netflix and find movies effectively, follow these steps:
-1. Install Netflix app on your device - [How to download the Netflix app](https://help.netflix.com/en/node/101653)
-2. Create your account choosing the preferred subscription type and payment method - [How to sign up for Netflix](https://help.netflix.com/en/node/112419)
+1. [Install Netflix app](https://help.netflix.com/en/node/101653) on your device
+2. [Create your account](https://help.netflix.com/en/node/112419) choosing the preferred subscription type and payment method
 3. Sign in to your account 
 4. Choose the desired profile (placing the cursor over the top right icon)
 
@@ -104,6 +104,9 @@ Follow the steps described in [Prerequisites (1)](#prerequisites-1) and [search 
    <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/5.png" width="1000" height="440">
 3. Click on _**Play**_ button 
 
+### Rate a Movie or TV Show on Netflix
+#### Prerequisites (3)
+#### Steps (3)
 
 
 
