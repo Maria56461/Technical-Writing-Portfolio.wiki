@@ -53,7 +53,9 @@ To make use of the numerous search options provided by Netflix and find movies e
 
 #### Steps
 1. If you are not sure which movies are available on Netflix and which ones you want to watch, you can get inspired by Netflix recommendations while **scrolling down** in the **Home tab**. They are personalized and sorted by various categories. 
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/3.png" width="640" height="360">
+##### _Netflix homepage_
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/3.png" width="640" height="360"> <br>
+##### _Netflix personalized recommendations on the homepage_
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/4.png" width="640" height="360">
 
 #### Example
