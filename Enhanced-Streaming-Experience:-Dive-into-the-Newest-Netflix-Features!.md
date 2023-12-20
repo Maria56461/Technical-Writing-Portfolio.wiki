@@ -16,7 +16,8 @@ We are excited to announce a **new** Netflix **feature** that empowers you with 
 
 This enhancement aligns with our commitment to delivering a **personalized** and **user-centric** streaming experience. We believe this improvement will make it even more enjoyable for you to explore and manage your collection of movies and TV shows.
 
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Steps to.jpg"> <br>
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Steps to.jpg">
 
 ## BUG FIXES
 ### Clarity Restored: _**My List**_ Visibility Bug Squashed!
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Test.jpg">
