@@ -20,4 +20,6 @@ This enhancement aligns with our commitment to delivering a **personalized** and
 
 ## BUG FIXES
 ### Clarity Restored: _**My List**_ Visibility Bug Squashed!
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Test.jpg">
+
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Test.jpg"><br>
+We appreciate your patience and understanding as we worked swiftly to address this issue. If you still do **not** have this issue solved or have any trouble verifying the fix, please [contact Customer Support](https://help.netflix.com/en/contactus).  
