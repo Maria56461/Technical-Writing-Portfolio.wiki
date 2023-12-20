@@ -9,19 +9,19 @@ _Read Time: 6-7 minutes_
    1.1 [Introductory Information](#Introductory-Information)<br>
    1.2 [Main Features](#Main-Features)
 2. [Search Movies or TV Shows on Netflix](#Search-Movies-or-TV-Shows-on-Netflix)<br>
-   2.1 [Prerequisites (1)](#prerequisites-1)<br>
-   2.2 [Steps (1)](#steps-1)<br>
+   2.1 [Before Searching - Access the Main Page](#Before-Searching)<br>
+   2.2 [Steps](#steps-1)<br>
    2.3 [Example](#Example)
 3. [Watch a Movie or TV Show on Netflix](#Watch-a-Movie-or-TV-Show-on-Netflix)<br>
-   3.1 [Prerequisites (2)](#prerequisites-2)<br>
-   3.2 [Steps (2)](#steps-2)
+   3.1 [Before Watching](#Before-Watching)<br>
+   3.2 [Steps](#steps-2)
 4. [Rate a Movie or TV Show on Netflix](#Rate-a-Movie-or-TV-Show-on-Netflix)<br>
-   4.1 [Prerequisites (3)](#prerequisites-3)<br>
-   4.2 [Steps (3)](#steps-3)
-5. [Create a profile for kids on Netflix](#Create-a-profile-for-kids-on-Netflix)<br>
+   4.1 [Before Rating](#Before-Rating)<br>
+   4.2 [Steps](#steps-3)
+5. [Create a Profile for Kids on Netflix](#Create-a-Profile-for-Kids-on-Netflix)<br>
    5.1 [Summary](#Summary)<br>
-   5.2 [Prerequisites (4)](#prerequisites-4)<br>
-   5.3 [Steps (4)](#steps-4)<br>
+   5.2 [Before Creating a Kids Profile](#Before-Creating-a-Kids-Profile)<br>
+   5.3 [Steps](#steps-4)<br>
 
 ### What is Netflix?
 #### Introductory Information
@@ -46,14 +46,14 @@ Subscribers can take full advantage of the following Netflix benefits:
 * possibility for users to [rate](https://help.netflix.com/en/node/9898?q=How%20to%20rate%20TV%20shows%20and%20movies) the content already viewed
 
 ### Search Movies or TV Shows on Netflix
-#### Prerequisites (1)
-To make use of the numerous search options provided by Netflix and find movies effectively, follow these steps:
+#### <a name="Before-Searching">Before Searching - Access the Main Page</a>
+To make use of the numerous search options provided by Netflix and find movies effectively, first access the Netflix main page by following these steps:
 1. [Install Netflix app](https://help.netflix.com/en/node/101653) on your device
 2. [Create your account](https://help.netflix.com/en/node/112419) choosing the preferred subscription type and payment method
 3. Sign in to your account 
 4. Choose the desired profile (placing the cursor over the top right icon)
 
-#### Steps (1)
+#### <a name="steps-1">Steps</a>
 1. If you are not sure which movies are available on Netflix and which ones you want to watch:
       1. You can get inspired by Netflix **recommendations** while **scrolling down** in the **Home tab**. They are personalized and sorted by various categories. 
          ##### _Netflix homepage_
@@ -99,9 +99,9 @@ The table shows examples of how to use the Netflix _**Search**_ icon <img src="h
 | Name of an Actor/Director | **David Fincher**, **Claire Foy**, **Millie Bobby Brown** |
 
 ### Watch a Movie or TV Show on Netflix
-#### Prerequisites (2)
-Follow the steps described in [Prerequisites (1)](#prerequisites-1) and [search for the movie or TV show](#Search-Movies-or-TV-Shows-on-Netflix) you would like to watch. 
-#### Steps (2)
+#### Before Watching
+Follow the steps described in [Access the Main Page](#Before-Searching) and [search for the movie or TV show](#Search-Movies-or-TV-Shows-on-Netflix) you would like to watch. 
+#### <a name="steps-2">Steps</a>
 1. Place the cursor over the icon of the movie or TV show you would like to watch
 2. **Optional**: to get **more info** about the movie or TV show, click on the down arrow on the icon
    ##### _Getting detailed information about a movie or TV show on Netflix_
@@ -109,9 +109,9 @@ Follow the steps described in [Prerequisites (1)](#prerequisites-1) and [search 
 3. Click on _**Play**_ button 
 
 ### Rate a Movie or TV Show on Netflix
-#### Prerequisites (3)
-Follow the steps described in [Prerequisites (2)](#prerequisites-2) and [watch the movie or TV show](#Watch-a-Movie-or-TV-Show-on-Netflix) you would like to rate. 
-#### Steps (3)
+#### Before Rating
+Follow the steps described [here](#Watch-a-Movie-or-TV-Show-on-Netflix) to watch the movie or TV show you would like to rate. 
+#### <a name="steps-3">Steps</a>
 To help Netflix suggest higher quality and more personalized recommendations, rate as many of the movies and series you watch as possible:
 1. After watching a movie or TV show, click on _**Back to Browse**_ 
 2. Place the cursor on the icon of the movie or TV show that you have just watched
@@ -128,9 +128,9 @@ To help Netflix suggest higher quality and more personalized recommendations, ra
 * **personalized recommendations** of **child-friendly content** only
 * **customized** profile settings
 * **educational TV shows and documentaries** for children that can easily be found and organized
-#### Prerequisites (4)
-Follow the steps described in [Prerequisites (1)](#prerequisites-1).
-#### Steps (4)
+#### Before Creating a Kids Profile
+Follow the steps described in [Access the Main Page](#Before-Searching).
+#### <a name="steps-4">Steps</a>
 1. Place the cursor over your profile icon in the top right corner of the homepage
 2. Click on _**Manage Profiles**_
 3. Click on _**Add Profile**_
