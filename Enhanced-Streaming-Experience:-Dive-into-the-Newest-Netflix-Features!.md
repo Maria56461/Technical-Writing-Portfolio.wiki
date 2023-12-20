@@ -8,6 +8,7 @@ _**November 30, 2023**_
 
 ## WHAT'S NEW
 ### Seamless Browsing through _My List_: Try Our New Categorization and Sorting Options!
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/3.png" width="640" height="360"> <br>
 We are excited to announce a new feature in Netflix that empowers users with more control and organization within their My List. Based on user feedback, we have implemented a comprehensive sorting and categorization system to elevate your viewing experience.
 
 Key Features:
