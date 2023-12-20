@@ -19,3 +19,4 @@ This enhancement aligns with our commitment to delivering a **personalized** and
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Steps to.jpg"> <br>
 
 ## BUG FIXES
+### Clarity Restored: _**My List**_ Visibility Bug Squashed!
