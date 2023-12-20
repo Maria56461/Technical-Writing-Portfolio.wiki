@@ -25,7 +25,6 @@ We **resolved** a recent **bug** that affected the **visibility** of movies in t
 #### Bug Summary
 Customers reported an **anomaly** where they were **unable to view all the movies in their personalized watchlist**. Despite having 20 movies saved, users previously noted seeing up to 50. Discrepancies were noticed specifically on one profile, while others appeared unaffected.
 
-#### Status
-**Fixed** <br>
+#### Status: **Fixed**
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Test.jpg"><br>
 We appreciate your patience and understanding as we worked swiftly to address this issue. If you still do **not** have this issue solved or have any trouble verifying the fix, please [contact Customer Support](https://help.netflix.com/en/contactus).  
