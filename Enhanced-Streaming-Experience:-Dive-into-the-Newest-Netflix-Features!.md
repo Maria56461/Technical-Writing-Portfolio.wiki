@@ -45,3 +45,5 @@ We are pleased to inform you that we have **resolved** a recent **bug** that **a
 
 We appreciate the vigilance of our QA team in identifying and reporting this issue.
 If there is something left unclear, please [contact Customer Support](https://help.netflix.com/en/contactus). 
+
+> _**Disclaimer: This is an example of release notes describing new features and bug fixes of the latest Netflix update. The presented issues address a hypothetical scenario, they are not real and are only written for example purposes in Maria's Technical Writing Portfolio. Maria is not affiliated with Netflix in any way.**_
