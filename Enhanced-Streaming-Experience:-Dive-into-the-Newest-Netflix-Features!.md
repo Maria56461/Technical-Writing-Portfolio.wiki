@@ -16,8 +16,8 @@ We are excited to announce a **new** Netflix **feature** that empowers you with 
 
 This enhancement aligns with our commitment to delivering a **personalized** and **user-centric** streaming experience. We believe this improvement will make it even more enjoyable for you to explore and manage your collection of movies and TV shows.
 
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Steps to.jpg">
-
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Steps to.jpg"><br>
+If there is something left unclear, please [contact Customer Support](https://help.netflix.com/en/contactus). 
 ## BUG FIXES
 ### Clarity Restored: _**My List**_ Visibility Bug Squashed!
 We **resolved** a recent **bug** that affected the **visibility** of movies in the _**My List**_ section for some users. This issue having been promptly addressed, your _**My List**_ accurately reflects now the entirety of your saved content.
@@ -27,5 +27,21 @@ Customers reported an **anomaly** where they were **unable to view all the movie
 
 #### Status: **Fixed**
 <img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Test.jpg"><br>
-We appreciate your patience and understanding as we worked swiftly to address this issue. If you still do **not** have this issue solved or have any trouble verifying the fix, please [contact Customer Support](https://help.netflix.com/en/contactus).  
+We appreciate your patience and understanding as we worked swiftly to address this issue. If you still do **not** have this issue solved or have any trouble verifying the fix, please [contact Customer Support](https://help.netflix.com/en/contactus). 
+
+
+ 
 ### Smooth Browsing Restored - Buffer Overflow Bug Fixed
+We are pleased to inform you that we have **resolved** a recent **bug** that **affected the browsing experience** for a subset of users. This bug was reported by our dedicated **QA team** and **caused a buffer overflow when users clicked on multiple movies in quick succession**, resulting in **browser freezes**.
+
+#### What's enhanced now:
+* **Buffer Overflow Eliminated**: The root cause of the buffer overflow leading to browser freezes has been identified and successfully fixed. Users can now enjoy seamless browsing without interruptions.
+* **Better Performance**: With the bug resolved, users can click on movies in quick succession without encountering buffering issues or freezing, ensuring a more responsive browsing experience.
+
+#### Verify:
+1. Log in to your Netflix account
+2. Browse through movie selections and click on multiple titles in rapid succession
+3. Confirm that the browser now responds smoothly without any freezes
+
+We appreciate the vigilance of our QA team in identifying and reporting this issue.
+If there is something left unclear, please [contact Customer Support](https://help.netflix.com/en/contactus). 
