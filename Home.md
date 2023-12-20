@@ -6,5 +6,6 @@
 ## Table of Contents
 1. [Real Time Clock and Kitchen Alarm Timer with Arduino Uno](https://github.com/Maria56461/Technical-Writing-Portfolio/wiki/Real-Time-Clock-and-Kitchen-Alarm-Timer-with-Arduino-Uno)
 2. [Netflix: a Quick Start Guide](https://github.com/Maria56461/Technical-Writing-Portfolio/wiki/Netflix:-a-Quick-Start-Guide)
+3. [Enhanced Streaming Experience: Dive into the Newest Netflix Features!](https://github.com/Maria56461/Technical-Writing-Portfolio/wiki/Enhanced-Streaming-Experience:-Dive-into-the-Newest-Netflix-Features!)
 
 
