@@ -6,8 +6,25 @@ _Read Time: 6-7 minutes_
 # Netflix 8.97.3
 _**November 30, 2023**_
 
-## NEW FEATURES
+## WHAT'S NEW
 ### Seamless Browsing through _My List_: Try Our New Categorization and Sorting Options!
+We are excited to announce a new feature in Netflix that empowers users with more control and organization within their My List. Based on user feedback, we have implemented a comprehensive sorting and categorization system to elevate your viewing experience.
+
+Key Features:
+
+View by Categories: Now, users can seamlessly organize their My List by categories, allowing for a more intuitive and personalized browsing experience. Whether you're in the mood for thrillers, comedies, or documentaries, effortlessly navigate through your list with ease.
+
+Sort by Added Date, Title, or Rating: We understand that preferences vary, and with this release, users can sort their My List based on Added Date, Title, or Rating. Whether you want to rediscover recently added content, find your favorites alphabetically, or prioritize by ratings, the choice is yours.
+
+How to Access:
+
+Log in to your Netflix account.
+Navigate to "My List."
+Utilize the new dropdown menu to select your preferred category or sorting criterion.
+This enhancement aligns with our commitment to delivering a personalized and user-centric streaming experience. We believe these improvements will make it even more enjoyable for you to explore and manage your curated collection of movies and series.
+
+Thank you for being part of the Netflix community, and happy streaming!
+
 
 
 ## BUG FIXES
