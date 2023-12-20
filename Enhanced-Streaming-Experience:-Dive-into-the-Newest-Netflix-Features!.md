@@ -2,7 +2,7 @@
 
 _by Maria-Alexandra Barbu_
 
-_Read Time: 6-7 minutes_
+_Read Time: 4 minutes_
 # Netflix 8.97.3
 _**November 30, 2023**_
 
