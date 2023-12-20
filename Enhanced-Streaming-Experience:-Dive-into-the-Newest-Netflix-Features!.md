@@ -8,24 +8,14 @@ _**November 30, 2023**_
 
 ## WHAT'S NEW
 ### Seamless Browsing through _My List_: Try Our New Categorization and Sorting Options!
-<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/3.png" width="640" height="360"> <br>
-We are excited to announce a new feature in Netflix that empowers users with more control and organization within their My List. Based on user feedback, we have implemented a comprehensive sorting and categorization system to elevate your viewing experience.
+We are excited to announce a **new** Netflix **feature** that empowers you with more control and organization within your personalized watch list created in _**My List**_ section. Based on **user feedback**, we have implemented a comprehensive **sorting** and **categorization** system to elevate your viewing experience.
+#### Key Features:
+* **View by Categories**: Now you can easily have the movies or TV shows in your list sorted by categories, which offers you a more intuitive browsing experience. Whether you're in the mood for dramas, thrillers, comedies, or documentaries, enjoy navigating through your customized list with ease!
 
-Key Features:
+* **Sort by _Added Date_, _Title_, or _Rating_**: Starting from this release, users can sort their _**My List**_ based on three sorting criteria: _**Added Date**_, **_Title_**, or _**Rating**_. Whether you want to rediscover recently added content, find your favorites alphabetically, or prioritize by ratings, the choice is yours.
 
-View by Categories: Now, users can seamlessly organize their My List by categories, allowing for a more intuitive and personalized browsing experience. Whether you're in the mood for thrillers, comedies, or documentaries, effortlessly navigate through your list with ease.
+This enhancement aligns with our commitment to delivering a **personalized** and **user-centric** streaming experience. We believe this improvement will make it even more enjoyable for you to explore and manage your collection of movies and TV shows.
 
-Sort by Added Date, Title, or Rating: We understand that preferences vary, and with this release, users can sort their My List based on Added Date, Title, or Rating. Whether you want to rediscover recently added content, find your favorites alphabetically, or prioritize by ratings, the choice is yours.
-
-How to Access:
-
-Log in to your Netflix account.
-Navigate to "My List."
-Utilize the new dropdown menu to select your preferred category or sorting criterion.
-This enhancement aligns with our commitment to delivering a personalized and user-centric streaming experience. We believe these improvements will make it even more enjoyable for you to explore and manage your curated collection of movies and series.
-
-Thank you for being part of the Netflix community, and happy streaming!
-
-
+<img src="https://github.com/Maria56461/Technical-Writing-Portfolio/blob/main/Steps to.jpg"> <br>
 
 ## BUG FIXES
