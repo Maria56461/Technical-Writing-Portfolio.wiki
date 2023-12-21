@@ -48,7 +48,7 @@ Subscribers can take full advantage of the following Netflix benefits:
 ### Search Movies or TV Shows on Netflix
 #### <a name="Before-Searching">Before Searching - Access the Main Page</a>
 To make use of the numerous search options provided by Netflix and find movies effectively, first access the Netflix main page by following these steps:
-1. [Install Netflix app](https://help.netflix.com/en/node/101653) on your device
+1. Access [Netflix](https://www.netflix.com) on your device
 2. [Create your account](https://help.netflix.com/en/node/112419) choosing the preferred subscription type and payment method
 3. Sign in to your account 
 4. Choose the desired profile (placing the cursor over the top right icon)
