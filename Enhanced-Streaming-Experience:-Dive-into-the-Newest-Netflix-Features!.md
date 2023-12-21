@@ -7,17 +7,17 @@ _Read Time: 4 minutes_
 _**November 30, 2023**_
 
 ## Table of Contents
-1. [WHAT'S NEW](#whats-new)<br>
-    1.1 [Seamless Browsing through _My List_: Try Our New Categorization and Sorting Options!](#seamless-browsing-through-my-list-try-our-new-categorization-and-sorting-options)<br>
-        1.1.1 [New Key Features](#New-Key-Features)<br>
-        1.1.2 [Steps to Use Our New Categorization and Sorting Options](#Steps-to-Use-Our-New-Categorization-and-Sorting-Options)
-2. [BUG FIXES](#BUG-FIXES)<br>
-    2.1 [Clarity Restored: _**My List**_ Visibility Bug Squashed!](#clarity-restored-my-list-visibility-bug-squashed)<br>
-        2.1.1 [Bug Summary](#bug-summary)<br>
-        2.1.2 [Verify Bug Fix: _**My List**_ Visibility Issue](#verify-bug-fix-my-list-visibility-issue)<br>
-    2.2 [Smooth Browsing Restored - Buffer Overflow Bug Fixed](#smooth-browsing-restored---buffer-overflow-bug-fixed)<br>
-        2.2.1 [What's enhanced now](#whats-enhanced-now)<br>
-        2.2.2 [Verify](#Verify)
+1. [WHAT'S NEW](#whats-new)
+   1. [Seamless Browsing through _My List_: Try Our New Categorization and Sorting Options!](#seamless-browsing-through-my-list-try-our-new-categorization-and-sorting-options)
+       1. [New Key Features](#New-Key-Features)
+       2. [Steps to Use Our New Categorization and Sorting Options](#Steps-to-Use-Our-New-Categorization-and-Sorting-Options)
+2. [BUG FIXES](#BUG-FIXES)
+   1. [Clarity Restored: _**My List**_ Visibility Bug Squashed!](#clarity-restored-my-list-visibility-bug-squashed)
+      1. [Bug Summary](#bug-summary)
+      2. [Verify Bug Fix: _**My List**_ Visibility Issue](#verify-bug-fix-my-list-visibility-issue)
+   2. [Smooth Browsing Restored - Buffer Overflow Bug Fixed](#smooth-browsing-restored---buffer-overflow-bug-fixed)
+      1. [What's enhanced now](#whats-enhanced-now)
+      2. [Verify](#Verify)
 
 ## WHAT'S NEW
 ### Seamless Browsing through _My List_: Try Our New Categorization and Sorting Options!
